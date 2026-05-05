@@ -75,7 +75,7 @@ let goToPage = "";
 
 if (userName && userAge >= 18 && !userIsBlocked) {
     userIsLoggedIn = true;
-    goToPage = "/home";
+    goToPage = "uploading --> /home";
     console.log(goToPage);
 } else if (userIsBlocked) {
     console.log("Get the f*ck out of here!");
@@ -101,5 +101,13 @@ at betingelsen din fungerer som den skal.
 ******************************************************************************/
 
 const userMale = false;
+const hasRing = true;
+const young = true;
 
-let userTitle = "Mr." ? userMale : "Mr.s"; // And that's all?)))
+let userTitle = userMale
+    ? console.log("Mr.")
+    : young
+      ? console.log("Miss")
+      : hasRing
+        ? console.log("Mrs.")
+        : console.log("Who are you?"); // And that's all?)))
